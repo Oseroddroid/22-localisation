@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service de localisation — Projet 22</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Service de localisation</h1>
+    <p>Projet 22 · API sur le port 6022 · inspiré de adrianhajdin/project_travel_companion</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Ajouter un élément</h2>
+      <form id="form">
+      <label>Nom
+        <input name="nom" type="text" step="any" required>
+      </label>
+      <label>Adresse
+        <input name="adresse" type="text" step="any" required>
+      </label>
+      <label>Latitude
+        <input name="latitude" type="number" step="any" required>
+      </label>
+      <label>Longitude
+        <input name="longitude" type="number" step="any" required>
+      </label>
+        <button type="submit">Ajouter</button>
+      </form>
+      <p id="message" class="message"></p>
+    </section>
+    <section class="card">
+      <h2>Rechercher</h2>
+      <input id="recherche" placeholder="Mot-clé…">
+    </section>
+    <section class="card">
+      <h2>Éléments (<span id="compte">0</span>)</h2>
+      <table>
+        <thead><tr>
+      <th>Nom</th>
+      <th>Adresse</th>
+      <th>Latitude</th>
+      <th>Longitude</th>
+          <th>Actions</th>
+        </tr></thead>
+        <tbody id="corps"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
