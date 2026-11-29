@@ -3,7 +3,7 @@ import express from 'express';
 import cors from 'cors';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import itemRoutes from './routes/itemRoutes.js';
+import { itemRoutes } from './routes/itemRoutes.js';
 import { errorMiddleware } from './middleware/errorMiddleware.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
